@@ -1,0 +1,18 @@
+number of parameters: 16.04M
+Epoch 10/100, Loss: 6.9643
+Epoch 20/100, Loss: 4.3008
+Epoch 30/100, Loss: 3.3846
+Epoch 40/100, Loss: 3.4591
+Epoch 50/100, Loss: 3.5223
+Epoch 60/100, Loss: 3.4758
+Epoch 70/100, Loss: 3.5005
+Epoch 80/100, Loss: 3.4734
+Epoch 90/100, Loss: 3.3204
+Epoch 100/100, Loss: 3.2993
+
+Generated text:
+ HimanshugKrri tw eVg(ec scin iennso ulne  
+ect etK rcnrTnnron t
+-n
+-  Hpgandinrun n Ru nmHgsi gsl
+- nhnenKtT

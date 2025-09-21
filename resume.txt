@@ -1,0 +1,22 @@
+Himanshu Bansal
+Email: himanshu@example.com
+Phone: +91-XXXXXXXXXX
+
+Education:
+- B.Tech in Computer Science, JK Lakshmipat University, Jaipur
+- Minor in Mathematics with AI specialization
+
+Skills:
+- Python, PyTorch, VHDL
+- AR-VR development, Unreal Engine, Blender
+- Deep learning, Handwritten text extraction
+
+Internships & Projects:
+- Kernel crash debugging (Linux & Windows)
+- Handwritten text recognition using CRAFT and PyTorch
+- Autonomous vehicle lane decision-making using VHDL
+
+Achievements:
+- Coursera Ambassador 2024
+- Summer internship at MNIT Jaipur
+- Campus leadership roles
